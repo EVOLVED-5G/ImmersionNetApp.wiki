@@ -6,7 +6,7 @@
 
 | Rule | Number of secrets leaked |
 |---|---|
-| Dominios expuestos | 9 |
+| Dominios expuestos | 20 |
 
 ***
 
@@ -15,6 +15,17 @@
 ## Passwords detected in commit history
 | Severity |  Description | Match | File | Commit message | Author | Date |
 |---|---|---|---|---|---|---|
+|low|Dominios expuestos| localization-nef.apps.ocp-epg.hi.inet|[K8s/OLD_Capif_and_nef/environment.yaml](https://github.com/Telefonica/Evolved5g-ImmersionNetApp/blob/730a6287e801a45c89f7cd3e05d355b2c2adab0d/K8s/OLD_Capif_and_nef/environment.yaml#L18-L18)|[Update repo in Telefonica repo](https://github.com/Telefonica/Evolved5g-ImmersionNetApp/commit/730a6287e801a45c89f7cd3e05d355b2c2adab0d)|Evolved5G|2023-09-25 14:23|
+|low|Dominios expuestos|ocalization-capif.apps.ocp-epg.hi.inet|[K8s/OLD_Capif_and_nef/environment.yaml](https://github.com/Telefonica/Evolved5g-ImmersionNetApp/blob/730a6287e801a45c89f7cd3e05d355b2c2adab0d/K8s/OLD_Capif_and_nef/environment.yaml#L23-L23)|[Update repo in Telefonica repo](https://github.com/Telefonica/Evolved5g-ImmersionNetApp/commit/730a6287e801a45c89f7cd3e05d355b2c2adab0d)|Evolved5G|2023-09-25 14:23|
+|low|Dominios expuestos|IP: immersion-nef.apps.ocp-epg.hi.inet|[K8s/environment.yaml](https://github.com/Telefonica/Evolved5g-ImmersionNetApp/blob/730a6287e801a45c89f7cd3e05d355b2c2adab0d/K8s/environment.yaml#L13-L13)|[Update repo in Telefonica repo](https://github.com/Telefonica/Evolved5g-ImmersionNetApp/commit/730a6287e801a45c89f7cd3e05d355b2c2adab0d)|Evolved5G|2023-09-25 14:23|
+|low|Dominios expuestos|p://immersion-nef.apps.ocp-epg.hi.inet|[K8s/environment.yaml](https://github.com/Telefonica/Evolved5g-ImmersionNetApp/blob/730a6287e801a45c89f7cd3e05d355b2c2adab0d/K8s/environment.yaml#L17-L17)|[Update repo in Telefonica repo](https://github.com/Telefonica/Evolved5g-ImmersionNetApp/commit/730a6287e801a45c89f7cd3e05d355b2c2adab0d)|Evolved5G|2023-09-25 14:23|
+|low|Dominios expuestos|: immersion-capif.apps.ocp-epg.hi.inet|[K8s/environment.yaml](https://github.com/Telefonica/Evolved5g-ImmersionNetApp/blob/730a6287e801a45c89f7cd3e05d355b2c2adab0d/K8s/environment.yaml#L22-L22)|[Update repo in Telefonica repo](https://github.com/Telefonica/Evolved5g-ImmersionNetApp/commit/730a6287e801a45c89f7cd3e05d355b2c2adab0d)|Evolved5G|2023-09-25 14:23|
+|low|Dominios expuestos|: immersion-capif.apps.ocp-epg.hi.inet|[K8s/environment.yaml](https://github.com/Telefonica/Evolved5g-ImmersionNetApp/blob/730a6287e801a45c89f7cd3e05d355b2c2adab0d/K8s/environment.yaml#L25-L25)|[Update repo in Telefonica repo](https://github.com/Telefonica/Evolved5g-ImmersionNetApp/commit/730a6287e801a45c89f7cd3e05d355b2c2adab0d)|Evolved5G|2023-09-25 14:23|
+|low|Dominios expuestos|T: immsersion-tsn.apps.ocp-epg.hi.inet|[K8s/environment.yaml](https://github.com/Telefonica/Evolved5g-ImmersionNetApp/blob/730a6287e801a45c89f7cd3e05d355b2c2adab0d/K8s/environment.yaml#L27-L27)|[Update repo in Telefonica repo](https://github.com/Telefonica/Evolved5g-ImmersionNetApp/commit/730a6287e801a45c89f7cd3e05d355b2c2adab0d)|Evolved5G|2023-09-25 14:23|
+|low|Dominios expuestos|p://immersion-nef.apps.ocp-epg.hi.inet|[src/python/emulator/Emulator_Utils.py](https://github.com/Telefonica/Evolved5g-ImmersionNetApp/blob/730a6287e801a45c89f7cd3e05d355b2c2adab0d/src/python/emulator/Emulator_Utils.py#L27-L27)|[Update repo in Telefonica repo](https://github.com/Telefonica/Evolved5g-ImmersionNetApp/commit/730a6287e801a45c89f7cd3e05d355b2c2adab0d)|Evolved5G|2023-09-25 14:23|
+|low|Dominios expuestos|  - immersion-nef.apps.ocp-epg.hi.inet|[K8s/deployment.yaml](https://github.com/Telefonica/Evolved5g-ImmersionNetApp/blob/730a6287e801a45c89f7cd3e05d355b2c2adab0d/K8s/deployment.yaml#L133-L133)|[Update repo in Telefonica repo](https://github.com/Telefonica/Evolved5g-ImmersionNetApp/commit/730a6287e801a45c89f7cd3e05d355b2c2adab0d)|Evolved5G|2023-09-25 14:23|
+|low|Dominios expuestos|- immersion-capif.apps.ocp-epg.hi.inet|[K8s/deployment.yaml](https://github.com/Telefonica/Evolved5g-ImmersionNetApp/blob/730a6287e801a45c89f7cd3e05d355b2c2adab0d/K8s/deployment.yaml#L134-L134)|[Update repo in Telefonica repo](https://github.com/Telefonica/Evolved5g-ImmersionNetApp/commit/730a6287e801a45c89f7cd3e05d355b2c2adab0d)|Evolved5G|2023-09-25 14:23|
+|low|Dominios expuestos| - immsersion-tsn.apps.ocp-epg.hi.inet|[K8s/deployment.yaml](https://github.com/Telefonica/Evolved5g-ImmersionNetApp/blob/730a6287e801a45c89f7cd3e05d355b2c2adab0d/K8s/deployment.yaml#L135-L135)|[Update repo in Telefonica repo](https://github.com/Telefonica/Evolved5g-ImmersionNetApp/commit/730a6287e801a45c89f7cd3e05d355b2c2adab0d)|Evolved5G|2023-09-25 14:23|
 |low|Dominios expuestos|      image = "dockerhub.hi.inet|[iac/terraform/main.tf](https://github.com/Telefonica/Evolved5g-ImmersionNetApp/blob/29d564474fdf4a867f50ca5a12d6e91f0be2a80d/iac/terraform/main.tf#L12-L12)|[Update repo in Telefonica repo](https://github.com/Telefonica/Evolved5g-ImmersionNetApp/commit/29d564474fdf4a867f50ca5a12d6e91f0be2a80d)|Alejandro Molina Sanchez|2022-12-01 13:12|
 |low|Dominios expuestos|ACTORY_CREDENTIALS}" dockerhub.hi.inet|[pac/Jenkins-build.groovy](https://github.com/Telefonica/Evolved5g-ImmersionNetApp/blob/29d564474fdf4a867f50ca5a12d6e91f0be2a80d/pac/Jenkins-build.groovy#L43-L43)|[Update repo in Telefonica repo](https://github.com/Telefonica/Evolved5g-ImmersionNetApp/commit/29d564474fdf4a867f50ca5a12d6e91f0be2a80d)|Alejandro Molina Sanchez|2022-12-01 13:12|
 |low|Dominios expuestos|lved-5g/dummy-netapp dockerhub.hi.inet|[pac/Jenkins-build.groovy](https://github.com/Telefonica/Evolved5g-ImmersionNetApp/blob/29d564474fdf4a867f50ca5a12d6e91f0be2a80d/pac/Jenkins-build.groovy#L44-L44)|[Update repo in Telefonica repo](https://github.com/Telefonica/Evolved5g-ImmersionNetApp/commit/29d564474fdf4a867f50ca5a12d6e91f0be2a80d)|Alejandro Molina Sanchez|2022-12-01 13:12|
@@ -25,6 +36,6 @@
 |low|Dominios expuestos|FT_URL= 'https://openshift-epg.hi.inet|[pac/Jenkins-destroy.groovy](https://github.com/Telefonica/Evolved5g-ImmersionNetApp/blob/29d564474fdf4a867f50ca5a12d6e91f0be2a80d/pac/Jenkins-destroy.groovy#L13-L13)|[Update repo in Telefonica repo](https://github.com/Telefonica/Evolved5g-ImmersionNetApp/commit/29d564474fdf4a867f50ca5a12d6e91f0be2a80d)|Alejandro Molina Sanchez|2022-12-01 13:12|
 |low|Dominios expuestos|FT_URL= 'https://openshift-epg.hi.inet|[pac/Jenkins-deploy.groovy](https://github.com/Telefonica/Evolved5g-ImmersionNetApp/blob/29d564474fdf4a867f50ca5a12d6e91f0be2a80d/pac/Jenkins-deploy.groovy#L13-L13)|[Update repo in Telefonica repo](https://github.com/Telefonica/Evolved5g-ImmersionNetApp/commit/29d564474fdf4a867f50ca5a12d6e91f0be2a80d)|Alejandro Molina Sanchez|2022-12-01 13:12|
 ***
-Date: 2023-06-12
+Date: 2023-09-25
 
 
